@@ -15,3 +15,5 @@ public abstract class InventoryOperations {
 
     public abstract void stockOut(String id, int quantity);
 }
+public abstract void updateProduct(String id,
+                                   java.util.Scanner sc);
