@@ -110,17 +110,15 @@ public class InventoryManager extends InventoryOperations {
     }
 
     @Override
-    public void updateProduct(String id) {
+public void updateProduct(String id,
+                          java.util.Scanner sc) {
 
-        Product p = findProduct(id);
+    Product p = findProduct(id);
 
-        if (p == null) {
-            System.out.println("Product not found!");
-            return;
-        }
-
-        java.util.Scanner sc =
-                new java.util.Scanner(System.in);
+    if (p == null) {
+        System.out.println("Product not found!");
+        return;
+    }
 
         System.out.print("Enter new product name: ");
         p.setName(sc.nextLine());
